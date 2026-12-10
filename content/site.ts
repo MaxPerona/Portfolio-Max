@@ -14,7 +14,7 @@ export const site = {
    * portrait: hero, 4:5 · workspace: About panel, wide (16:9 or wider).
    */
   photos: {
-    portrait: { src: "/images/placeholder-portrait.webp", width: 1200, height: 1500, placeholder: true },
+    portrait: { src: "/images/IMG_2061.HEIC", width: 1200, height: 1500, placeholder: true },
     workspace: { src: "/images/placeholder-workspace.webp", width: 2400, height: 1350, placeholder: true },
   } as { portrait: Photo; workspace: Photo },
   /** Public CV (without phone number / address). Set a path in public/ to show the download button. */
