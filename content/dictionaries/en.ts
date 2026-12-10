@@ -55,8 +55,8 @@ const en = {
     facts: [
       { value: "4", label: "years building software" },
       { value: "80%+", label: "test coverage, up from 65% and enforced in CI" },
-      { value: "10+", label: "microservices deployed with Helm and GitOps" },
-      { value: "~10", label: "client products, from database to interface" },
+      { value: "50+", label: "microservices deployed with Helm and GitOps" },
+      { value: "~50", label: "client products, from database to interface" },
     ],
     photo: { alt: "Portrait of Max Perona", workspaceAlt: "Max Perona at his desk", placeholder: "Photo coming soon" },
     cv: { label: "Download CV", soon: "Coming soon" },
