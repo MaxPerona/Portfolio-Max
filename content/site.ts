@@ -18,7 +18,7 @@ export const site = {
     workspace: { src: "/images/placeholder-workspace.webp", width: 2400, height: 1350, placeholder: true },
   } as { portrait: Photo; workspace: Photo },
   /** Public CV (without phone number / address). Set a path in public/ to show the download button. */
-  cv: null as string | null,
+  cv: "CV_MaxPerona_ENG (1).pdf" as string | null,
   // Meet the person first, then the work (decided Oct 2026, see the motion study).
   sections: ["home", "about", "projects", "experience", "skills", "contact"] as const,
 } as const;
