@@ -53,8 +53,8 @@ const es: Dictionary = {
     facts: [
       { value: "4", label: "años desarrollando software" },
       { value: "80%+", label: "cobertura de tests, desde el 65%, exigida en CI" },
-      { value: "10+", label: "microservicios desplegados con Helm y GitOps" },
-      { value: "~10", label: "productos para clientes, de la base de datos a la interfaz" },
+      { value: "50+", label: "microservicios desplegados con Helm y GitOps" },
+      { value: "~50", label: "productos para clientes, de la base de datos a la interfaz" },
     ],
     photo: { alt: "Retrato de Max Perona", workspaceAlt: "Max Perona en su escritorio", placeholder: "Foto próximamente" },
     cv: { label: "Descargar CV", soon: "Próximamente" },
